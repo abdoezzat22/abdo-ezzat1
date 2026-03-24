@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eng/Abdo Ezzat — Portfolio</title>
+
+  <!-- Google Fonts: Syne (display) + Space Mono (mono accent) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION BAR
+  ============================ -->
+  <nav id="navbar">
+    <div class="nav-logo">AE</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#data">Contact</a></li>
+      <li><a href="#age">Age</a></li>
+    </ul>
+    <div class="nav-indicator"></div>
+  </nav>
+
+  <!-- ============================
+       HERO SECTION
+  ============================ -->
+  <section id="hero">
+    <!-- Particle canvas for animated background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Animated grid overlay -->
+    <div class="grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        <span>Available for opportunities</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line">Welcome to the</span>
+        <span class="line accent">world of</span>
+        <span class="line glow">Eng/Abdo Ezzat</span>
+      </h1>
+      <p class="hero-sub">Computer Science · Artificial Intelligence · Sphinx University</p>
+      <a href="#about" class="hero-cta">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Decorative corner brackets -->
+    <div class="corner top-left"></div>
+    <div class="corner top-right"></div>
+    <div class="corner bottom-left"></div>
+    <div class="corner bottom-right"></div>
+  </section>
+
+  <!-- ============================
+       ABOUT SECTION
+  ============================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="avatar-frame">
+            <div class="avatar-inner">
+              <span class="avatar-initials">AE</span>
+            </div>
+            <div class="avatar-ring ring-1"></div>
+            <div class="avatar-ring ring-2"></div>
+            <div class="avatar-ring ring-3"></div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="typing-text" id="aboutTyping">
+            I know you by myself, I am <strong>Abdulrahman Ezzat Ali</strong>, a student of the second division, <strong>Computers and Artificial Intelligence</strong>, Sphinx University. I live in Assiut governorate, Abnoub Center, specifically.
+          </p>
+          <div class="about-tags">
+            <span class="tag">🎓 2nd Year Student</span>
+            <span class="tag">💻 CS & AI</span>
+            <span class="tag">📍 Assiut, Egypt</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       PERSONAL DATA SECTION
+  ============================ -->
+  <section id="data" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <h2 class="section-title">My Data</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="cards-grid">
+
+        <!-- Phone Card -->
+        <div class="contact-card" data-index="0">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-label">Phone</span>
+            <span class="card-value">01093940558</span>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Instagram Card -->
+        <a href="https://instagram.com/abdo_iq166" target="_blank" class="contact-card link-card" data-index="1">
+          <div class="card-icon instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-label">Instagram</span>
+            <span class="card-value">@abdo_iq166</span>
+          </div>
+          <div class="card-arrow">↗</div>
+          <div class="card-glow"></div>
+        </a>
+
+        <!-- TikTok Card -->
+        <a href="https://tiktok.com/@abdo_ezzat_1333" target="_blank" class="contact-card link-card" data-index="2">
+          <div class="card-icon tiktok">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.21 8.21 0 004.79 1.53V6.77a4.85 4.85 0 01-1.02-.08z"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-label">TikTok</span>
+            <span class="card-value">@abdo_ezzat_1333</span>
+          </div>
+          <div class="card-arrow">↗</div>
+          <div class="card-glow"></div>
+        </a>
+
+        <!-- Facebook Card -->
+        <a href="https://facebook.com/AbdUlrahman.Bn.Ezzat" target="_blank" class="contact-card link-card" data-index="3">
+          <div class="card-icon facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="card-label">Facebook</span>
+            <span class="card-value">AbdUlrahman Bn Ezzat</span>
+          </div>
+          <div class="card-arrow">↗</div>
+          <div class="card-glow"></div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       AGE SECTION
+  ============================ -->
+  <section id="age" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <h2 class="section-title">My Age</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="age-showcase">
+        <div class="age-counter-wrap">
+          <div class="age-orbit">
+            <div class="orbit-ring o1"></div>
+            <div class="orbit-ring o2"></div>
+            <div class="orbit-dot d1"></div>
+            <div class="orbit-dot d2"></div>
+          </div>
+          <div class="age-display">
+            <span class="age-number" id="ageCounter">0</span>
+            <span class="age-unit">Years Old</span>
+          </div>
+        </div>
+        <div class="age-info">
+          <div class="milestone">
+            <span class="milestone-val">2nd</span>
+            <span class="milestone-label">University Year</span>
+          </div>
+          <div class="milestone">
+            <span class="milestone-val">∞</span>
+            <span class="milestone-label">Ambitions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+  ============================ -->
+  <footer id="footer">
+    <div class="footer-line"></div>
+    <div class="footer-inner">
+      <span class="footer-logo">AE</span>
+      <p class="footer-copy">© 2026 Eng/Abdo Ezzat — All Rights Reserved</p>
+      <div class="footer-links">
+        <a href="https://instagram.com/abdo_iq166" target="_blank">IG</a>
+        <a href="https://tiktok.com/@abdo_ezzat_1333" target="_blank">TT</a>
+        <a href="https://facebook.com/AbdUlrahman.Bn.Ezzat" target="_blank">FB</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
